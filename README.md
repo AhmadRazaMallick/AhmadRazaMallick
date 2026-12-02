@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmadrazamallick/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/AhmadRazaMallick?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Portfolio-Repositories-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
-  <img alt="CCNA certified" src="https://img.shields.io/badge/CCNA-Certified-087F8C?style=for-the-badge&logo=cisco&logoColor=white">
+  <a href="https://cp.certmetrics.com/cisco/en/public/verify/credential/8caa07efe7354078bb4e1c8bd0790279"><img alt="CCNA certified" src="https://img.shields.io/badge/CCNA-Certified-087F8C?style=for-the-badge&logo=cisco&logoColor=white"></a>
 </p>
 
 ## About me
@@ -13,7 +13,7 @@ CCNA-certified Computer Science and Engineering graduate (B.E., 2024), building 
 **Open to:** Junior Network Engineer · NOC Engineer · Network Support Engineer
 
 - **Education:** B.E. Computer Science and Engineering — New Horizon College of Engineering, Bangalore (2024)
-- **Certification:** Cisco Certified Network Associate (CCNA), June 2026–June 2029
+- **Certification:** Cisco Certified Network Associate (CCNA), June 2026–June 2029 — [Verify credential](https://cp.certmetrics.com/cisco/en/public/verify/credential/8caa07efe7354078bb4e1c8bd0790279)
 - **Current focus:** Routing and switching, network security, monitoring, and automation
 
 ## Featured engineering projects
