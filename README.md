@@ -1,0 +1,86 @@
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Ahmad Raza | Network Engineering, NOC Operations and Automation"></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmadrazamallick/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/AhmadRazaMallick?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Portfolio-Repositories-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
+  <img alt="CCNA certified" src="https://img.shields.io/badge/CCNA-Certified-087F8C?style=for-the-badge&logo=cisco&logoColor=white">
+</p>
+
+## About me
+
+CCNA-certified Computer Science and Engineering graduate (B.E., 2024), building practical skills in enterprise networking, NOC troubleshooting, and Python-based network automation. My portfolio focuses on reproducible lab designs, Cisco IOS configurations, verification procedures, and clear technical documentation.
+
+**Open to:** Junior Network Engineer · NOC Engineer · Network Support Engineer
+
+- **Education:** B.E. Computer Science and Engineering — New Horizon College of Engineering, Bangalore (2024)
+- **Certification:** Cisco Certified Network Associate (CCNA), June 2026–June 2029
+- **Current focus:** Routing and switching, network security, monitoring, and automation
+
+## Featured engineering projects
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [**Enterprise Campus Network Lab**](https://github.com/AhmadRazaMallick/enterprise-campus-network-lab) | Multi-VLAN campus, inter-VLAN routing, LACP, HSRP, OSPF, PAT and failover verification procedures. Packet Tracer live validation pending. |
+| [**HQ-to-Branch IPsec VPN Lab**](https://github.com/AhmadRazaMallick/hq-branch-ipsec-vpn-lab) | IKEv1/ESP, crypto ACLs, NAT exemption, DHCP snooping, Syslog and SNMP. Packet Tracer live validation pending. |
+| [**Cisco Network Automation with Netmiko**](https://github.com/AhmadRazaMallick/cisco-network-automation-netmiko) | Concurrent SSH configuration backups, CPU/memory/interface checks, OSPF/HSRP health reports, CSV and offline demo. Live hardware validation pending. |
+
+## Technical toolkit
+
+<p>
+<img alt="Cisco" src="https://img.shields.io/badge/Cisco-IOS-049FD9?style=flat-square&logo=cisco&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="Netmiko" src="https://img.shields.io/badge/Netmiko-SSH-087F8C?style=flat-square">
+<img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-Fundamentals-FCC624?style=flat-square&logo=linux&logoColor=black">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-Version%20Control-181717?style=flat-square&logo=github&logoColor=white">
+</p>
+
+| Domain | Knowledge and lab practice |
+| :--- | :--- |
+| Networking | TCP/IP, IPv4/IPv6, subnetting, DNS, DHCP, LAN/WAN |
+| Routing & switching | VLAN, 802.1Q, STP, LACP, OSPF, EIGRP, HSRP |
+| Security | ACLs, NAT/PAT, IPsec fundamentals, SSH, port security, DHCP snooping |
+| NOC operations | Ping, traceroute, Cisco show commands, Syslog, SNMP |
+| Automation | Python fundamentals, Netmiko, YAML, concurrent tasks, CSV reporting |
+| Tools & systems | Cisco Packet Tracer, Wireshark, Linux, Windows Server, Git/GitHub |
+| Additional skills | SQL, HTML, CSS |
+
+## All public projects
+
+<!-- PROJECTS:START -->
+| Repository | Focus |
+| :--- | :--- |
+| [cisco-network-automation-netmiko](https://github.com/AhmadRazaMallick/cisco-network-automation-netmiko) | Cisco configuration backup and health-check automation |
+| [enterprise-campus-network-lab](https://github.com/AhmadRazaMallick/enterprise-campus-network-lab) | Enterprise campus networking and redundancy |
+| [hq-branch-ipsec-vpn-lab](https://github.com/AhmadRazaMallick/hq-branch-ipsec-vpn-lab) | Site-to-site IPsec VPN and NOC monitoring |
+<!-- PROJECTS:END -->
+
+<sub>Automatically refreshed daily by GitHub Actions after setup. Includes public, non-fork, non-archived project repositories. [Browse all repositories](https://github.com/AhmadRazaMallick?tab=repositories).</sub>
+
+## Portfolio statistics
+
+<!-- STATS:START -->
+| Public projects | Stars | Forks |
+| :---: | :---: | :---: |
+| 3 | Pending first refresh | Pending first refresh |
+
+Primary repository languages will appear after the first successful refresh.
+<!-- STATS:END -->
+
+[View GitHub contributions and activity](https://github.com/AhmadRazaMallick#contributions)
+
+## How I approach network troubleshooting
+
+```text
+Identify impact -> Check physical/link status -> Validate VLAN/IP/routing
+                -> Check ACL/NAT/VPN -> Restore service -> Verify -> Document
+```
+
+## Additional learning
+
+- IBM SkillsBuild: Journey to Cloud — Envisioning Your Solution (2024)
+- IBM SkillsBuild: Getting Started with Enterprise Data Science (2023)
+
+---
+
+<p align="center"><b>Build. Verify. Troubleshoot. Document.</b><br>Connect on <a href="https://www.linkedin.com/in/ahmadrazamallick/">LinkedIn</a>.</p>
