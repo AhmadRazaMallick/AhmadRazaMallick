@@ -50,9 +50,9 @@ CCNA-certified Computer Science and Engineering graduate (B.E., 2024), building 
 <!-- PROJECTS:START -->
 | Repository | Focus |
 | :--- | :--- |
-| [cisco-network-automation-netmiko](https://github.com/AhmadRazaMallick/cisco-network-automation-netmiko) | Cisco configuration backup and health-check automation |
-| [enterprise-campus-network-lab](https://github.com/AhmadRazaMallick/enterprise-campus-network-lab) | Enterprise campus networking and redundancy |
-| [hq-branch-ipsec-vpn-lab](https://github.com/AhmadRazaMallick/hq-branch-ipsec-vpn-lab) | Site-to-site IPsec VPN and NOC monitoring |
+| [hq-branch-ipsec-vpn-lab](https://github.com/AhmadRazaMallick/hq-branch-ipsec-vpn-lab) | View repository for details |
+| [enterprise-campus-network-lab](https://github.com/AhmadRazaMallick/enterprise-campus-network-lab) | Enterprise Campus Network Design &amp; Implementation featuring Multi-VLAN segmentation, L3 EtherChannel, HSRP redundancy, OSPF routing, NAT, and DHCP Snooping. |
+| [cisco-network-automation-netmiko](https://github.com/AhmadRazaMallick/cisco-network-automation-netmiko) | View repository for details |
 <!-- PROJECTS:END -->
 
 <sub>Automatically refreshed daily by GitHub Actions after setup. Includes public, non-fork, non-archived project repositories. [Browse all repositories](https://github.com/AhmadRazaMallick?tab=repositories).</sub>
@@ -62,9 +62,13 @@ CCNA-certified Computer Science and Engineering graduate (B.E., 2024), building 
 <!-- STATS:START -->
 | Public projects | Stars | Forks |
 | :---: | :---: | :---: |
-| 3 | Pending first refresh | Pending first refresh |
+| 3 | 0 | 0 |
 
-Primary repository languages will appear after the first successful refresh.
+**Primary repository languages** (number of projects, not percentage of code):
+
+| Language | Projects |
+| :--- | ---: |
+| Python | 1 |
 <!-- STATS:END -->
 
 [View GitHub contributions and activity](https://github.com/AhmadRazaMallick#contributions)
