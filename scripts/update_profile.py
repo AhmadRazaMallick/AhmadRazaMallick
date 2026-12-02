@@ -71,10 +71,34 @@ def replace_section(text, name, body):
         raise ValueError(f"Invalid marker order for {name}")
     return result
 
+def write_metrics(projects, stats):
+    match = re.search(r"\| (\d+) \| (\d+) \| (\d+) \|", stats)
+    if not match:
+        raise ValueError("Missing metrics")
+    values = list(match.groups())
+    values.append(str(sum(1 for line in stats.splitlines() if re.fullmatch(r"\| [^|]+ \| \d+ \|", line))))
+    labels = ["PUBLIC PROJECTS", "STARS", "FORKS", "LANGUAGES"]
+    cards = []
+    for i, (label, value) in enumerate(zip(labels, values)):
+        x = 24 + 209 * i
+        cx = x + 102.5
+        cards.append(f'<rect x="{x}" y="49" width="205" height="102" rx="10" fill="#173249" stroke="#34516b"/><text x="{cx}" y="99" text-anchor="middle" font-size="31" font-weight="bold" fill="#f3f8fc">{value}</text><text x="{cx}" y="130" text-anchor="middle" font-size="12" fill="#bdcedd">{label}</text>')
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-labelledby="title desc">'
+           '<title id="title">Portfolio metrics</title>'
+           '<desc id="desc">' + ", ".join(f"{v} {l.lower()}" for l, v in zip(labels, values)) + '</desc>'
+           '<rect width="880" height="188" rx="16" fill="#0c1b2b"/>'
+           '<g font-family="Verdana,Arial,sans-serif">'
+           '<text x="25" y="31" font-size="14" letter-spacing="2" fill="#67e8d4" font-weight="bold">PORTFOLIO METRICS</text>'
+           '<text x="855" y="31" text-anchor="end" font-size="12" fill="#a3b8cc">GITHUB DATA</text>'
+           + "".join(cards) +
+           '<text x="25" y="172" font-size="11" fill="#a3b8cc">Public, original, non-archived repositories only. Languages = distinct primary languages.</text></g></svg>\n')
+    (README.parent / "assets" / "portfolio-stats.svg").write_text(svg, encoding="utf-8")
+
 def main():
     original = README.read_text(encoding="utf-8")
     projects, stats = build_sections(fetch_repositories())
     updated = replace_section(replace_section(original, "PROJECTS", projects), "STATS", stats)
+    write_metrics(projects, stats)
     if updated != original:
         README.write_text(updated, encoding="utf-8")
         print("Updated portfolio")
