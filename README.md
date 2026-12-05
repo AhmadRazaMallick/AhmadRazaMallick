@@ -10,6 +10,7 @@
 
 - [Telephone Billing System (2022)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2022-telephone-billing-system) — Java application for calculating, saving and printing itemised telephone bills. [View screenshots](https://github.com/AhmadRazaMallick/AhmadRazaMallick/blob/main/academic-projects/2022-telephone-billing-system/README.md#example-output).
 - [News Portal (2023)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2023-news-portal) — Python and SQLite newspaper with daily editions, breaking news and an editorial desk. [View screenshots](https://github.com/AhmadRazaMallick/AhmadRazaMallick/blob/main/academic-projects/2023-news-portal/README.md#example-output).
+- [Metro Bazaar E-commerce Storefront (30 May 2024)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2024-metro-bazaar) — Internship project covering product browsing, checkout and order fulfilment. [View screenshots](https://github.com/AhmadRazaMallick/AhmadRazaMallick/blob/main/academic-projects/2024-metro-bazaar/README.md#example-output).
 
 ## Professional overview
 
@@ -107,7 +108,7 @@ Identify impact -> Check physical/link status -> Validate VLAN/IP/routing
 - IBM SkillsBuild: Getting Started with Enterprise Data Science (2023)
 - NPTEL: Problem Solving Through Programming in C; Social Networking
 - Workshop: Boosting Performance Through Caching
-- Academic projects: E-commerce front-end (HTML, CSS, Bootstrap) and Electricity Bill Management System (Python).
+- Additional academic project: Electricity Bill Management System (Python).
 
 ---
 

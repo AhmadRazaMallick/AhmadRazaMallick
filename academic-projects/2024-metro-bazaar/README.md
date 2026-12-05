@@ -5,6 +5,28 @@
 
 This portfolio implementation follows the shopping and order-management workflows described in the Metro Bazaar internship report. The demonstration catalogue is a paper shop with six original cover designs sold as prints, notebooks and postcards. Prices are in Indian rupees.
 
+## Example output
+
+### Storefront
+
+The paper shop opens with the current collection. Shoppers can search by name, select a category or sort by price.
+
+![Metro Bazaar storefront showing paper and print designs and the catalogue controls](screenshots/storefront.png)
+
+### Shopping bag and checkout
+
+Two Monsoon Lines prints at ₹690 each produce a **₹1,380.00** order.
+
+![Shopping bag for two Monsoon Lines prints and the sample delivery form](screenshots/checkout.png)
+
+### Customer receipt
+
+![Confirmed demo order with its reference, item quantity and total](screenshots/order-confirmation.png)
+
+### Staff fulfilment
+
+![Staff catalogue and the demo order after it has been marked shipped](screenshots/staff-desk.png)
+
 ## Run on your laptop
 
 Install Node.js 22.13 or later. Open a terminal in `academic-projects/2024-metro-bazaar` and run:
