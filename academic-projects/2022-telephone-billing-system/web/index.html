@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173d36">
+  <title>Linebook | Telephone Billing System</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="bar"><div class="wrap top">
+    <a class="brand" href="#new" aria-label="Linebook home"><span class="mark" aria-hidden="true">L</span>Linebook</a>
+    <nav aria-label="Billing navigation"><a id="new-link" href="#new">New bill</a><a id="ledger-link" href="#ledger">Saved bills</a></nav>
+  </div></header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to use the billing workspace.</noscript>
+    <p id="message" role="status" aria-live="polite" hidden></p>
+    <section id="new-view">
+      <div class="heading"><h1>Telephone billing</h1><p>Calculate a monthly bill from a subscriber’s call usage.</p></div>
+      <div class="workbench">
+        <section class="panel">
+          <div class="panel-title"><h2>Subscriber &amp; usage</h2><button type="button" id="example" class="text-btn">Use example</button></div>
+          <form id="bill-form">
+            <label>Subscriber name<input name="name" autocomplete="off" maxlength="80" required placeholder="Full name"></label>
+            <div class="pair">
+              <label>Telephone number<input name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digits"></label>
+              <label>Billing month<input name="month" type="month" min="0001-01" max="9999-12" required></label>
+            </div>
+            <div class="rule"></div>
+            <div class="pair">
+              <label>Tariff plan<select name="plan" required aria-describedby="plan-details"></select></label>
+              <label>Call minutes<input name="minutes" type="number" min="0" max="100000" step="1" required placeholder="Total minutes"></label>
+            </div>
+            <p id="plan-details" class="plan"></p>
+            <button type="submit" class="primary" id="calculate">Calculate bill <span aria-hidden="true">→</span></button>
+          </form>
+        </section>
+        <section class="panel statement" aria-labelledby="preview-heading">
+          <div class="panel-title"><h2 id="preview-heading">Statement preview</h2></div>
+          <div id="preview"><p class="empty-preview">Enter the subscriber’s details and calculate the bill to see the itemised charges.</p></div>
+          <button id="save" type="button" class="secondary" disabled>Save bill</button>
+        </section>
+      </div>
+    </section>
+    <section id="ledger-view" hidden>
+      <div class="heading"><h1>Saved bills</h1><p>Find an issued monthly statement and open its printable copy.</p></div>
+      <div class="panel ledger">
+        <div class="panel-title"><h2>Bill register</h2><a href="#new">New bill</a></div>
+        <label class="filter">Find a bill<input id="filter" type="search" placeholder="Name, telephone number or YYYY-MM"></label>
+        <div id="register"></div>
+      </div>
+    </section>
+    <section id="invoice-view" hidden>
+      <div class="back"><a href="#ledger">← Saved bills</a></div>
+      <div class="panel invoice"><div class="panel-title"><h1>Telephone statement</h1><button id="print" class="secondary" type="button">Print bill</button></div><div id="invoice"></div></div>
+    </section>
+    <footer>Linebook <span aria-hidden="true">/</span> Telephone Billing System · Academic project, 2022</footer>
+  </main>
+</body>
+</html>
