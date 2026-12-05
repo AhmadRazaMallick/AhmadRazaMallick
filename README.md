@@ -6,6 +6,11 @@
   <a href="https://cp.certmetrics.com/cisco/en/public/verify/credential/8caa07efe7354078bb4e1c8bd0790279"><img alt="CCNA certified" src="https://img.shields.io/badge/CCNA-Certified-087F8C?style=for-the-badge&logo=cisco&logoColor=white"></a>
 </p>
 
+## Academic projects
+
+- [Telephone Billing System (2022)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2022-telephone-billing-system) — Java application for calculating, saving and printing itemised telephone bills.
+- [News Portal (2023)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2023-news-portal) — Python and SQLite newspaper with daily editions, breaking news and an editorial desk.
+
 ## Professional overview
 
 CCNA-certified Computer Science and Engineering graduate (B.E., 2024), building practical skills in enterprise networking, NOC troubleshooting, and Python-based network automation. My portfolio focuses on reproducible lab designs, Cisco IOS configurations, verification procedures, and clear technical documentation.
@@ -103,8 +108,6 @@ Identify impact -> Check physical/link status -> Validate VLAN/IP/routing
 - NPTEL: Problem Solving Through Programming in C; Social Networking
 - Workshop: Boosting Performance Through Caching
 - Academic projects: E-commerce front-end (HTML, CSS, Bootstrap) and Electricity Bill Management System (Python).
-- [Telephone Billing System (2022)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2022-telephone-billing-system) — Java application for calculating, saving and printing itemised telephone bills.
-- [News Portal (2023)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2023-news-portal) — Python and SQLite newspaper with daily editions, breaking news and an editorial desk.
 
 ---
 
