@@ -4,6 +4,20 @@
 
 Linebook is a Java web application that turns a subscriber’s monthly call minutes into an itemised telephone bill. It applies a plan allowance, charges for extra minutes, calculates a sample tax and keeps an issued statement available for lookup or printing.
 
+## Example output
+
+### Monthly bill calculation
+
+The Starter plan includes 100 minutes. Entering 145 minutes adds ₹33.75 in usage charges and brings the total to **₹274.65** after the sample tax.
+
+![Linebook showing the sample subscriber, 145 call minutes and the itemised total of ₹274.65](screenshots/bill-calculation.png)
+
+### Saved statement
+
+After saving, the September 2022 bill opens as a statement that can be printed or reopened from **Saved bills**.
+
+![Saved September 2022 telephone statement with the Print bill button and itemised charges](screenshots/saved-statement.png)
+
 ## Run on your laptop
 
 Install a **JDK 17 or later**. Open a terminal inside `academic-projects/2022-telephone-billing-system` and run the following command on Windows, macOS or Linux.

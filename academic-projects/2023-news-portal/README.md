@@ -4,6 +4,20 @@
 
 The Northbridge Post is a campus newspaper web application built with Python and SQLite. Readers can browse daily editions, follow breaking stories, search the paper and read full articles. A local newsroom lets an editor draft, revise and publish stories.
 
+## Example output
+
+### Newspaper front page
+
+The sample edition for **20 November 2023** features *The library after five*. The breaking desk and section links let readers browse the rest of the paper.
+
+![The Northbridge Post front page with the lead story, breaking headlines and section navigation](screenshots/front-page.png)
+
+### Full article
+
+Selecting **Read story** opens the headline, byline, publication time and full article text.
+
+![The library after five opened in the article reader, showing the byline and complete story](screenshots/article-view.png)
+
 ## Run on your laptop
 
 Install **Python 3.10 or later**. Open a terminal inside `academic-projects/2023-news-portal`.
