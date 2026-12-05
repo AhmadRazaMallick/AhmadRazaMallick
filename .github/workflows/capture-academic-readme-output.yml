@@ -1,0 +1,100 @@
+name: Capture published application output
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/capture-academic-readme-output.yml']
+permissions:
+  contents: read
+jobs:
+  capture:
+    if: github.event.deleted == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the Chromium test browser
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Capture four screens from the local demo applications
+        shell: python
+        run: |
+          from pathlib import Path
+          import subprocess
+          import sys
+          import tempfile
+          import time
+          from contextlib import ExitStack
+          from urllib.request import urlopen
+          from playwright.sync_api import sync_playwright, expect
+          
+          root = Path("academic-projects").resolve()
+          out = Path("captured-output")
+          out.mkdir()
+          
+          def start(stack, args, folder, url):
+              proc = subprocess.Popen(args, cwd=folder)
+              def stop():
+                  proc.terminate()
+                  proc.wait(timeout=10)
+              stack.callback(stop)
+              for i in range(150):
+                  if proc.poll() is not None:
+                      raise RuntimeError("Server exited")
+                  try:
+                      with urlopen(url, timeout=1) as res:
+                          if res.status == 200:
+                              return
+                  except OSError:
+                      time.sleep(0.1)
+              raise RuntimeError("Server start timed out")
+          
+          with tempfile.TemporaryDirectory() as tmp, ExitStack() as stack, sync_playwright() as p:
+              start(stack, ["java", "BillingServer.java", "8080", tmp + "/bills"], root / "2022-telephone-billing-system", "http://127.0.0.1:8080")
+              start(stack, [sys.executable, "app.py", "--db", tmp + "/paper.sqlite3"], root / "2023-news-portal", "http://127.0.0.1:8000")
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={"width": 1200, "height": 780}, device_scale_factor=1)
+              page.goto("http://127.0.0.1:8080")
+              page.get_by_role("button", name="Use example").click()
+              expect(page.locator("#preview .total dd")).to_have_text("₹274.65")
+              page.get_by_label("Billing month").fill("2022-09")
+              page.get_by_role("button", name="Calculate bill").click()
+              expect(page.locator("#preview")).to_contain_text("September 2022")
+              expect(page.locator("#preview .total dd")).to_have_text("₹274.65")
+              page.screenshot(path=out / "bill-calculation.png", full_page=True)
+              page.get_by_role("button", name="Save bill").click()
+              expect(page.locator("#invoice .total dd")).to_have_text("₹274.65")
+              expect(page.locator("#invoice")).to_contain_text("Demo Subscriber")
+              page.locator("#invoice-view .panel").screenshot(path=out / "saved-statement.png")
+              page.goto("http://127.0.0.1:8000")
+              expect(page.get_by_role("heading", name="The library after five")).to_be_visible()
+              page.screenshot(path=out / "front-page.png", full_page=True)
+              page.get_by_role("link", name="Read story").click()
+              expect(page.locator(".copy")).to_contain_text("ground-floor reading room")
+              page.screenshot(path=out / "article-view.png", full_page=True)
+              browser.close()
+      - name: Stage immutable PNG files for README review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, hashlib, json, os, subprocess
+          from pathlib import Path
+          for photo in sorted(Path("captured-output").glob("*.png")):
+              raw = photo.read_bytes()
+              assert raw[:8] == bytes.fromhex("89504e470d0a1a0a")
+              expected = hashlib.sha1(b"blob " + str(len(raw)).encode() + bytes(1) + raw).hexdigest()
+              result = subprocess.run(["gh", "api", "--method", "POST", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/git/blobs", "--input", "-"], input=json.dumps({"encoding":"base64", "content":base64.b64encode(raw).decode()}), text=True, capture_output=True, check=True)
+              assert json.loads(result.stdout)["sha"] == expected
+              print("PREVIEW_FILE", photo.name, expected, len(raw))
