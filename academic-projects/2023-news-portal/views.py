@@ -96,7 +96,7 @@ def listing(rows, category, query, edition, day, days):
             options = f'<option selected value="{esc(day)}">{date_label(day)}</option>' + options
         if options:
             control = f"""<form class="archive" action="/" method="get"><input type="hidden" name="edition" value="archive">
-<label>Edition date<select name="date">{options}</select></label><button>View edition</button></form>"""
+<label><span id="edition-date-label">Edition date</span><select name="date" aria-labelledby="edition-date-label">{options}</select></label><button>View edition</button></form>"""
     desc = f'{len(rows)} {"story" if len(rows) == 1 else "stories"}'
     if query:
         desc += f' matching “{esc(query)}”'
@@ -150,12 +150,12 @@ def editor(row, token, slug=None, error=""):
 <form class="editor" method="post" action="{action}">
 <input type="hidden" name="token" value="{esc(token)}"><input type="hidden" name="revision" value="{esc(row.get('revision',''))}">
 <label>Headline<input name="title" maxlength="150" required value="{esc(row.get('title',''))}"></label>
-<div class="pair"><label>Section<select name="category">{options}</select></label>
+<div class="pair"><label><span id="section-label">Section</span><select name="category" aria-labelledby="section-label">{options}</select></label>
 <label>Byline<input name="byline" maxlength="80" required value="{esc(row.get('byline',''))}"></label></div>
 <label>Summary<textarea rows="2" name="summary" maxlength="320" required>{esc(row.get('summary',''))}</textarea></label>
 <label>Story text<textarea rows="9" name="body" maxlength="20000" aria-describedby="paragraph-help" required>{esc(row.get('body',''))}</textarea></label>
 <small id="paragraph-help">Separate paragraphs with a blank line.</small>
-<div class="pair"><label>Publication status<select name="status">{statuses}</select></label>
+<div class="pair"><label><span id="publication-label">Publication status</span><select name="status" aria-labelledby="publication-label">{statuses}</select></label>
 <label class="check"><input type="checkbox" name="breaking" value="1"{checked}> Mark as breaking</label></div>
 <button type="submit">Save story</button></form>"""
     return layout(title, content)
