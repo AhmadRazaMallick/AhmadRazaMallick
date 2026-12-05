@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "the-library-after-five",
+    "title": "The library after five",
+    "category": "campus",
+    "byline": "Mira Sen",
+    "summary": "A late-reading pilot gives students two extra hours with the stacks, the study tables and a quieter campus.",
+    "body": "At five on Monday evening, the usual queue at the returns desk had a second line beside it. A group of students had come to collect desk lamps for the first night of Northbridge College’s extended reading hours.\n\nThe library will keep its ground-floor reading room open until 8 pm each weekday during the two-week pilot. The circulation desk closes at its usual time, so readers who need to borrow a book should check it out before 6 pm.\n\nStaff will record how many seats are used each evening. Students can leave a paper comment at the exit to help the library decide which hours to keep.",
+    "published_at": "2023-11-20T13:10:00Z",
+    "breaking": false
+  },
+  {
+    "slug": "west-gate-shuttle-stop",
+    "title": "Evening shuttle moves to the west gate",
+    "category": "campus",
+    "byline": "The Campus Desk",
+    "summary": "The 6 pm and 7 pm departures will use the west entrance while the main stop is resurfaced.",
+    "body": "The two evening shuttle services will leave from the west gate on Tuesday and Wednesday. The morning service will continue to use its regular stop.\n\nStudents walking from the library can follow the paved path beside the sports hall. The transport desk will post the regular stop’s reopening time on the noticeboard.",
+    "published_at": "2023-11-20T12:20:00Z",
+    "breaking": true
+  },
+  {
+    "slug": "repair-cafe-keyboards",
+    "title": "At the repair café, a second life for old keyboards",
+    "category": "technology",
+    "byline": "Ishan Das",
+    "summary": "Students sort donated keyboards into a small working collection for the open computer lab.",
+    "body": "At the first repair café of the term, volunteers labelled each donated keyboard before placing it on a test bench. A simple key tester helped the team separate worn keycaps from boards with damaged cables.\n\nSix keyboards returned to the open lab after cleaning. The remaining boards will be used for supervised practice at the next session. Students can sign up at the engineering society desk.",
+    "published_at": "2023-11-20T09:00:00Z",
+    "breaking": false
+  },
+  {
+    "slug": "poster-room-opens",
+    "title": "Inside the poster room",
+    "category": "culture",
+    "byline": "Leela Roy",
+    "summary": "An exhibition pairs hand-lettered playbills with the students who kept them safe.",
+    "body": "A row of playbills stretches along the gallery wall, beginning with a two-colour print made for a student production. Pencil notes on the reverse show where each poster was meant to hang.\n\nVisitors can turn the pages of a facsimile album at the entrance. The exhibition runs through Friday in the old seminar room, with a lunchtime tour led by the drama society.",
+    "published_at": "2023-11-19T15:30:00Z",
+    "breaking": false
+  },
+  {
+    "slug": "relay-handover-practice",
+    "title": "A relay decided at the handover",
+    "category": "sports",
+    "byline": "Arun Rao",
+    "summary": "A practice session puts four runners and a strip of chalk at the centre of next week’s relay.",
+    "body": "The relay squad spent its last session before the trials marking out the exchange zone. Each runner tried the approach twice while a teammate called the change.\n\nThe coach will use the trial times to select the running order. Students can watch from the seats beside the finishing straight when the track opens on Friday afternoon.",
+    "published_at": "2023-11-19T09:15:00Z",
+    "breaking": false
+  },
+  {
+    "slug": "observatory-open-evening",
+    "title": "Observatory shifts its open evening to Thursday",
+    "category": "technology",
+    "byline": "The Science Desk",
+    "summary": "Existing bookings carry over, with a second sign-up sheet available at the physics lab.",
+    "body": "The astronomy club has moved its open evening to Thursday to allow time for a mount repair. Members will run the same short introductory session for both visitor groups.\n\nStudents with an existing booking can keep their original time. Anyone unable to attend can release a place by contacting the physics lab desk during the lunch break.",
+    "published_at": "2023-11-18T14:00:00Z",
+    "breaking": true
+  },
+  {
+    "slug": "field-recording-walk",
+    "title": "Listening to the courtyard",
+    "category": "culture",
+    "byline": "Mira Sen",
+    "summary": "A field-recording walk turns ordinary campus sounds into a listening exercise.",
+    "body": "The walk began with a minute of silence beside the canteen. Then the group listed the sounds it could hear, from a trolley crossing the paving to leaves shifting against the benches.\n\nBack in the studio, participants arranged short recordings into a shared listening map. A copy of the map will be available at the media room during the next open afternoon.",
+    "published_at": "2023-11-18T10:00:00Z",
+    "breaking": false
+  }
+]
