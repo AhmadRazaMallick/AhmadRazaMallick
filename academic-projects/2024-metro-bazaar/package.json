@@ -1,0 +1,21 @@
+{
+  "name": "metro-bazaar-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --outdir=public/build --entry-names=shop",
+    "prestart": "npm run build",
+    "start": "node server.mjs",
+    "admin": "node admin.mjs",
+    "test": "node --test tests/api.test.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.3",
+    "esbuild": "0.25.12",
+    "mongodb": "6.21.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

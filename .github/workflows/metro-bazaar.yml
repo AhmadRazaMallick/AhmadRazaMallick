@@ -1,0 +1,71 @@
+name: Metro Bazaar storefront
+on:
+  push:
+    paths: ['academic-projects/2024-metro-bazaar/**', '.github/workflows/metro-bazaar.yml']
+  pull_request:
+    paths: ['academic-projects/2024-metro-bazaar/**', '.github/workflows/metro-bazaar.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: academic-projects/2024-metro-bazaar
+jobs:
+  shop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    services:
+      mongo:
+        image: mongo:7.0
+        ports: ['27017:27017']
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ping:1}).ok'"
+          --health-interval 5s --health-timeout 4s --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm install
+      - name: Format the release source
+        run: npx --yes prettier@3.6.2 --write "*.mjs" "src/*" "public/index.html" "tests/*.mjs"
+      - run: npm run build
+      - name: SQLite checkout and inventory tests
+        run: npm test
+      - name: MongoDB checkout and inventory tests
+        env:
+          MONGODB_URI: mongodb://127.0.0.1:27017
+        run: npm test
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Browser purchase and staff fulfilment
+        env:
+          PREVIEW_DIR: screenshots
+        run: python tests/browser.py
+      - name: Package public storefront previews and formatted source
+        shell: python
+        run: |
+          import base64, hashlib, zipfile
+          from pathlib import Path
+          photos = sorted(Path('screenshots').glob('*.png'))
+          assert len(photos) == 4
+          with zipfile.ZipFile('release.zip','w',compression=zipfile.ZIP_DEFLATED) as z:
+              for p in [Path('package-lock.json'),Path('public/index.html'),*Path('.').glob('*.mjs'),*Path('src').glob('*'),*Path('tests').glob('*.mjs'),*photos]:
+                  z.write(p,p.as_posix())
+          data=Path('release.zip').read_bytes()
+          print('PUBLIC_ARCHIVE_SHA256',hashlib.sha256(data).hexdigest())
+          encoded=base64.b64encode(data).decode()
+          for i in range(0,len(encoded),4000):
+              print('PUBLIC_PREVIEW_CHUNK',i,encoded[i:i+4000])
+      - uses: actions/upload-artifact@v4
+        with:
+          name: storefront-release
+          path: academic-projects/2024-metro-bazaar/release.zip
+          retention-days: 3
