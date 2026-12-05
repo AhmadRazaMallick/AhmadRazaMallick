@@ -1,0 +1,54 @@
+name: Academic project tests
+
+on:
+  push:
+    paths:
+      - 'academic-projects/**'
+      - '.github/workflows/academic-project-tests.yml'
+  pull_request:
+    paths:
+      - 'academic-projects/**'
+      - '.github/workflows/academic-project-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            java: '17'
+            python: '3.10'
+          - os: windows-2022
+            java: '21'
+            python: '3.12'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Verify telephone billing
+        working-directory: academic-projects/2022-telephone-billing-system
+        run: python -m unittest discover -s tests -v
+      - name: Verify the news portal
+        working-directory: academic-projects/2023-news-portal
+        run: python -m unittest discover -s tests -v
+      - name: Set up Chromium for browser tests
+        if: runner.os == 'Linux'
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - name: Exercise desktop and mobile browser workflows
+        if: runner.os == 'Linux'
+        run: python academic-projects/tests/browser_workflows.py
