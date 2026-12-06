@@ -2,7 +2,7 @@
 
 A Java and MySQL project for students learning database design and transactions. Follow a book from the catalogue to a reader’s card, then record its return and see the copy become available again.
 
-[Watch the 30-second walkthrough](assets/reading-room-demo.mp4) · [Ask Ahmad about pricing and purchase](https://www.linkedin.com/in/ahmadrazamallick/)
+[Watch the 30-second walkthrough](assets/reading-room-demo.mp4) · [Ask Ahmad about pricing and purchase](#contact-details)
 
 ![Reading Room dashboard showing twelve copies, three readers and one overdue loan](assets/overview.png)
 
@@ -21,4 +21,10 @@ A Java and MySQL project for students learning database design and transactions.
 
 The private delivery ZIP includes editable Java source, MySQL schema and sample records, Docker Compose setup, and a guide for running it on a laptop. This is a local, single-librarian application.
 
-[Contact Ahmad on LinkedIn](https://www.linkedin.com/in/ahmadrazamallick/) and mention **Reading Room** to request the price and delivery details. If LinkedIn asks you to connect first, include the project name in your connection note.
+### Contact details
+
+Mention **Reading Room** when you contact Ahmad for pricing and delivery details.
+
+- **Email** — [itsahmadrazamallick@gmail.com](mailto:itsahmadrazamallick@gmail.com)
+- **Mobile** — [+91-8789679358](tel:+918789679358)
+- **LinkedIn** — [Ahmad Raza Mallick](https://www.linkedin.com/in/ahmadrazamallick/)
