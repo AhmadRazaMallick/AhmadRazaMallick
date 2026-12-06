@@ -12,6 +12,10 @@
 - [News Portal (2023)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2023-news-portal) — Python and SQLite newspaper with daily editions, breaking news and an editorial desk. [View screenshots](https://github.com/AhmadRazaMallick/AhmadRazaMallick/blob/main/academic-projects/2023-news-portal/README.md#example-output).
 - [Metro Bazaar E-commerce Storefront (30 May 2024)](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/academic-projects/2024-metro-bazaar) — Internship project covering product browsing, checkout and order fulfilment. [View screenshots](https://github.com/AhmadRazaMallick/AhmadRazaMallick/blob/main/academic-projects/2024-metro-bazaar/README.md#example-output).
 
+## Student project demos
+
+[Reading Room · Library Management System](https://github.com/AhmadRazaMallick/AhmadRazaMallick/tree/main/student-projects/library-management-system) — View the Java/MySQL project screenshots, watch the 30-second walkthrough and enquire about the full project.
+
 ## Professional overview
 
 CCNA-certified Computer Science and Engineering graduate (B.E., 2024), building practical skills in enterprise networking, NOC troubleshooting, and Python-based network automation. My portfolio focuses on reproducible lab designs, Cisco IOS configurations, verification procedures, and clear technical documentation.
