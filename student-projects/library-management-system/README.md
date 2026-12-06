@@ -2,7 +2,7 @@
 
 A Java and MySQL project for students learning database design and transactions. Follow a book from the catalogue to a reader’s card, then record its return and see the copy become available again.
 
-[Watch the 30-second walkthrough](assets/reading-room-demo.mp4) · [Ask Ahmad about pricing and purchase](#contact-details)
+[Read the 6-page project report preview](reports/Reading_Room_Project_Report_Preview.pdf) · [Watch the 30-second walkthrough](assets/reading-room-demo.mp4) · [Ask Ahmad about pricing and purchase](#contact-details)
 
 ![Reading Room dashboard showing twelve copies, three readers and one overdue loan](assets/overview.png)
 
@@ -19,7 +19,7 @@ A Java and MySQL project for students learning database design and transactions.
 
 ## Purchase the full project
 
-The private delivery ZIP includes editable Java source, MySQL schema and sample records, Docker Compose setup, and a guide for running it on a laptop. This is a local, single-librarian application.
+The private delivery ZIP includes editable Java source, MySQL schema and sample records, Docker Compose setup, and a guide for running it on a laptop. The purchase package also includes a separate 15-page college project report PDF. This is a local, single-librarian application.
 
 ### Contact details
 
